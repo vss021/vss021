@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Next.Js**
 
-- - 💼 Currently working as a Full Stack Developer at **MY Dental Appnox**
+- 💼 Currently working as a Full Stack Developer at **MY Dental Appnox**
 
 - 👨‍💻 All of my projects are available at [vijay-s-portfolio.vercel.app](vijay-s-portfolio.vercel.app)
 
